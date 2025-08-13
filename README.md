@@ -14,26 +14,8 @@
 
 [MathForces (figma)](https://www.figma.com/design/C7oQXxYm65GSFrPiwsdGov/MathForces?node-id=0-1&t=5ad0QUxLXqYBFWAt-1)
 
-## Task 3
-
-На данный момент реализовано:
- - Авторизация
- - Просмотр задач
- - Отправка ответа на задачи с моментальной проверкой
-
-Пользователи и задачи (вместе с информацией о решивших) находится в `json-server` с базой `db.json`.
-
-Частично реализован рейтинг, он будет пересчитываться автоматически по результатам контестов (TODO).
-
-## Task 4
-
-Реализован весь frontend.
-
-## Task 5
-
-Реализована страница администрирования (создание, изменение и удаление задач и контестов).
-
-![Admin page](images/admin.png)
+## Панель администрирования
+![Admin page](images/admin-2.png)
 ![Create Problem Page](images/create-problem.png)
 ![Problem Created Page](images/problem-created.png)
 ![Problems 1](images/problems-1.png)
@@ -43,13 +25,7 @@
 ![Problem 2](images/problem-2.png)
 ![Problems 2](images/problems-2.png)
 
-## Task 6
-
-Вдогонку предыдущему заданию: добавлена страница редактирования пользователей в админке.
-
-![Admin page](images/admin-2.png)
-
-Все старые запросы в json-server теперь ходят в новый бэкенд. Вернулась возможность смотреть контесты, таблицу лидеров и решать задачи. 
+## Решение задач
 
 ![Problems Page](images/problems-3.png)
 ![Problem Page](images/problem-3-1.png)
@@ -59,9 +35,7 @@
 ![Leaderboard Page](images/leaderboard.png)
 ![Contests Page](images/contests.png)
 
-## Task 7
-
-Добавлен полный функционал контестов (участие, регистрация, отсутствие доступа к страницам upcoming контестов, внерейтинговое дорешивание задач), реализовано API для всего. Доработана админка.
+## Контесты
 
 ![Contests Page](images/task7/contests.png)
 ![Problems Page](images/task7/problems-1.png)
